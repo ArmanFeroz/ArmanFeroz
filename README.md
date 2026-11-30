@@ -4,4 +4,4 @@ I'm Arman Feroz. I am 19 years old, I'm currently studying a degree in Computer 
 
 I have currently attended **0** Hackathons, someone please invite me to one! 😭😭
 
-I have: <!-- CONTRIBUTIONS_START -->127<!-- CONTRIBUTIONS_END --> contributions
+I have: <!-- CONTRIBUTIONS_START -->131<!-- CONTRIBUTIONS_END --> contributions
