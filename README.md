@@ -7,5 +7,6 @@ I have currently attended **0** Hackathons, someone please invite me to one! ðŸ˜
 
 ![Snake animation](https://raw.githubusercontent.com/ArmanFeroz/ArmanFeroz/output/github-contribution-grid-snake-dark.svg)
 
-
-[![Website](https://img.shields.io/badge/Website-armanferoz.com-0969da?style=for-the-badge&logo=googlechrome&logoColor=white)](https://armanferoz.com)
+| Languages | Activity |
+| :---: | :---: |
+| ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ArmanFeroz&layout=compact&theme=dark&hide_border=true) | ![Streak](https://streak-stats.demolab.com?user=ArmanFeroz&theme=dark&hide_border=true) |
